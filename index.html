@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <title>FreshPress Laundry Service</title>
+</head>
+
+<body>
+  <div class="app-container">
+    <header>
+      <div class="logo-area">
+        <h1>FreshPress</h1>
+        <p>Professional Laundry Management</p>
+      </div>
+      <button id="sync-btn" onclick="refreshMenu()">Sync Prices</button>
+    </header>
+
+    <main>
+      <section id="services-section">
+        <div class="section-header">
+          <h2>Our Services</h2>
+          <div id="search-container-main"></div>
+        </div>
+        <div id="menu-container" class="grid-container"></div>
+      </section>
+
+      <section id="cart-section">
+        <!-- Cart will be injected here -->
+      </section>
+    </main>
+  </div>
+
+  <!-- Receipt Preview Overlay -->
+  <div id="receipt-overlay" class="overlay" style="display: none;">
+    <div id="receipt-preview-content"></div>
+  </div>
+
+  <script src="papaparse.min.js"></script>
+  <script src="config.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>
